@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 """
-BULLETPROOF RAG APP - Auto-detects everything and never fails
+RAG APP - Auto-detects everything and never fails
 Ultimate client demo version that handles all edge cases
 Now powered by Groq API for lightning-fast responses
 """
