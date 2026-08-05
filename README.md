@@ -5,7 +5,7 @@
 - **FAISS**: Vector similarity search (optional)
 - **Sentence Transformers**: Text embeddings (optional)
 
-## 🤝 Contributing
+##  Contributing
 
 This is a production-ready system. For improvements:
 1. Test thoroughly with `python test_groq.py`
@@ -13,11 +13,7 @@ This is a production-ready system. For improvements:
 3. Maintain sub-second response times
 4. Keep the single-file simplicity
 
-## 📄 License
-
-Open source - use freely for any purpose.
-
-## 🆘 Support
+## Support
 
 - **Test Script**: `python test_groq.py`
 - **Groq Console**: [console.groq.com](https://console.groq.com)
@@ -25,4 +21,4 @@ Open source - use freely for any purpose.
 
 ---
 
-**🎯 Ready to experience lightning-fast RAG? Get your free Groq API key and launch in under 2 minutes!**
+**Ready to experience lightning-fast RAG? Get your free Groq API key and launch in under 2 minutes!**
